@@ -1,0 +1,24 @@
+# STATUS.md — Blind Re-Audit of 50 Highest-Gamma G-HAT Galaxies
+
+- **2026-12-13T14:16:00Z** — Initialized git repository and committed pre-registered `FREEZE.md` (commit `dcd11d4`, strictly BLIND).
+- **2026-12-13T14:23:00Z** — Fetched independent public calibration catalogs from VizieR CfA + IRSA AllWISE: 1,154 normal galaxies (2MRS, 1,120 matched extended apertures), 883 known AGN (VV10), 394 known ULIRGs/LIRGs (IRAS RBGS).
+- **2026-12-13T14:28:46Z** — Completed 2,500 synthetic Kardashev-shell injections + 3,000 out-of-sample null controls (`results/controls_summary.json`). **All 7 pre-registered pass gates PASSED** while strictly BLIND:
+  - High-$\gamma$ injection recovery ($\gamma \in [0.40, 0.90]$, $T_w \in [150, 450]\,{\rm K}$, $N=988$): Estimator A = **93.62%**, Estimator B = **84.21%**, Combined (A+B+C) = **79.15%**, median $|\hat{\gamma}_{\rm BB} - \gamma_{\rm true}| = 0.0255$.
+  - Null control FPR ($N=3,000$): Combined (A+B+C) = **0.067%** overall (ULIRG 0.00%, AGN 0.00%, Scrambled 0.20%, Blend/FG-star 0.00%).
+- **2026-12-13T14:30:00Z** — Committed pre-unblinding freeze (`aa72323`) with `FREEZE.md` (v2), `ASSUMPTIONS.md`, 3 estimators, and 10 passing `pytest` tests (note: commit message typo said `11`; actual test count was 10 in `aa72323`, 11 in `b4c740c`, and 12 in R1).
+- **2026-12-13T14:39:11Z** — **UNBLINDED** the exact 50 highest-$\gamma$ G-HAT galaxies from Griffith et al. (2015, ApJS 217, 25, Table 6 via `arXiv:1504.03418`):
+  - 45/50 matched 7-band 2MASS+AllWISE (38/45 extended matched apertures); 5/50 missing 7-band (all 5 vetoed by Estimator C as interacting mergers/AGN).
+  - Estimator A pass: **16/50**; Estimator B pass: **28/50**; Photometry-only (A+B) pass: **9/50**; Estimator C clean: **6/50** (44/50 vetoed: 35 known AGN, 24 beam blends/artifacts, 9 Galactic stars/ISM, 8 known starbursts/ULIRGs).
+  - Combined (A+B+C) frozen survivors: **2/50** (`Arp 220` and `2MASX J05432362+5400439`).
+  - **Post-unblinding grief audit (`GRIEF.md`):** **0/50** credible Kardashev anomalies. `Arp 220` slipped past Estimator C due to SIMBAD sub-source shadowing (`[CMS2002] X-4`), and `2MASX J05432362+5400439` (`IRAS F05393+5359`, $z=0.0270$) is refuted by IRAS ($F_{60}=2.01\,{\rm Jy}, F_{100}=2.90\,{\rm Jy}$), AKARI-FIS ($S_{90}=1.94\,{\rm Jy}, S_{140}=2.57\,{\rm Jy}$), and NVSS ($S_{1.4}=6.9\,{\rm mJy}$) as an ordinary cold-dust star-forming LIRG ($L_{\rm IR} \approx 1.0 \times 10^{11}\,L_\odot$, $q_{\rm IR} \approx 2.48$).
+- **2026-12-13T14:41:58Z** — **FRESH-CLONE VERIFICATION PASSED (R0, BIT-FOR-BIT EXACT SHA-256 MATCH):** Cloned `cc5a4cd` into `<fresh-clone-dir>`, deleted derived results, reran `pytest` (11/11 passed in 3.56s), `score_ghat50()`, and `check_assumptions.py`:
+  - `results/ghat50_unblinded_results.csv`: `447ef8fc...` (`EXACT_MATCH`)
+  - `results/ghat50_summary.json`: `e7fd9612...` (`EXACT_MATCH`)
+  - `results/assumption_checks.json`: `14cb72ff...` (`EXACT_MATCH`)
+- **2026-12-13T15:08:00Z** — **R1 MINOR REVISION (`REFEREE_R1.md`, 0 FATAL / 7 MINOR fixed):**
+  - Minor #1 & #2: Disclosed Estimator B `profile` vs `extended_matched` photometry-mode mismatch (`Arp 220` `d_ulirg` 3.277 → 4.042) and 16/50 all-sky calibration–target overlap in `GRIEF.md`, `FREEZE.md` Section 6 erratum, and `src/fetch_calibration.py`.
+  - Minor #3: Fixed `query_simbad()` (`TOP 25` + `_select_best_simbad_row()` prioritizing extragalactic parent galaxy otypes over embedded X-ray/radio/SN sub-sources) with direct unit/regression test (`test_regression_simbad_subsource_shadowing`).
+  - Minor #4: Disclosed deterministic-flag synthetic control caveat for Estimator C in `GRIEF.md` Section 9.
+  - Minor #5: Guarded `np.isfinite(delta_bic_bb_mbb)` in `evaluate_vetoes()` + permanent regression test (`test_regression_starburst_veto_guards_nonfinite_delta_bic`); rescored `ghat50` (`veto_known_starburst_ulirg`: 8 → 6, `pass_estimator_c`: 6 → 7, `pass_all_abc`: unchanged at 2/50, astrophysical survivors: unchanged at 0/50).
+  - Minor #6: Aligned `ASSUMPTIONS.md` A2 (`97.32` at 8% floor), `FREEZE.md` Section 6 token erratum, and `STATUS.md` test-count note.
+  - Minor #7: Added `pyproject.toml` (`pythonpath = ["."]`, bare `.venv/bin/pytest` passes 12/12) and tracked `results/controls_injections.csv` & `results/controls_nulls.csv` for a clean working tree.

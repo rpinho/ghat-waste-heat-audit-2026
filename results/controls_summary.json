@@ -1,0 +1,81 @@
+{
+  "seed": 42,
+  "elapsed_sec": 136.43,
+  "calibration_counts": {
+    "normal_train": 577,
+    "normal_test": 577,
+    "agn_train": 441,
+    "agn_test": 442,
+    "ulirg_train": 197,
+    "ulirg_test": 197
+  },
+  "color_scorer_thresholds": {
+    "tau_norm": 4.100230948345584,
+    "tau_agn": 3.54846265920102,
+    "tau_ulirg": 3.54846265920102,
+    "tau_astro": 3.54846265920102,
+    "iso_thresh": 0.0007601067096471918
+  },
+  "injections": {
+    "n_total": 2500,
+    "all_recovery_a": 0.7772,
+    "all_recovery_b": 0.7644,
+    "all_recovery_abc": 0.6504,
+    "n_high_gamma_150_450K": 988,
+    "high_gamma_recovery_a": 0.9362348178137652,
+    "high_gamma_recovery_b": 0.8421052631578947,
+    "high_gamma_recovery_abc": 0.791497975708502,
+    "high_gamma_median_abs_gamma_err": 0.025522399503504545
+  },
+  "nulls": {
+    "n_total": 3000,
+    "overall_fpr_a": 0.14666666666666667,
+    "overall_fpr_b": 0.35733333333333334,
+    "overall_fpr_ab_photometry_only": 0.105,
+    "overall_fpr_abc": 0.0006666666666666666,
+    "per_class": {
+      "ulirg": {
+        "n": 800,
+        "fpr_a": 0.03125,
+        "fpr_b": 0.175,
+        "fpr_c": 0.575,
+        "fpr_ab_photometry_only": 0.0,
+        "fpr_abc": 0.0
+      },
+      "agn": {
+        "n": 800,
+        "fpr_a": 0.03,
+        "fpr_b": 0.06625,
+        "fpr_c": 0.15,
+        "fpr_ab_photometry_only": 0.00375,
+        "fpr_abc": 0.0
+      },
+      "scrambled": {
+        "n": 1000,
+        "fpr_a": 0.02,
+        "fpr_b": 0.553,
+        "fpr_c": 1.0,
+        "fpr_ab_photometry_only": 0.002,
+        "fpr_abc": 0.002
+      },
+      "blend_fgstar": {
+        "n": 400,
+        "fpr_a": 0.9275,
+        "fpr_b": 0.815,
+        "fpr_c": 0.0,
+        "fpr_ab_photometry_only": 0.775,
+        "fpr_abc": 0.0
+      }
+    }
+  },
+  "gates": {
+    "I1_sed_recovery_ge_85pct": true,
+    "I1_median_abs_gamma_err_le_0.08": true,
+    "I2_combined_recovery_ge_70pct": true,
+    "N1_overall_fpr_le_5pct": true,
+    "N2_ulirg_fpr_le_5pct": true,
+    "N2_agn_fpr_le_5pct": true,
+    "N2_blend_fpr_le_2pct": true
+  },
+  "all_gates_passed": true
+}

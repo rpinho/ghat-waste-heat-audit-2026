@@ -1,0 +1,9 @@
+[project]
+name = "alien-ghat-wasteheat"
+version = "0.2.0"
+description = "Independent blind re-audit of the 50 highest-gamma G-HAT galaxies (Griffith et al. 2015)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

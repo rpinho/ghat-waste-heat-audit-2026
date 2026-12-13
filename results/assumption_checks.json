@@ -1,0 +1,65 @@
+{
+  "A1_pah_counterexample": {
+    "true_model": "55K MBB (beta=1.8) + 1.8 mag W3 PAH excess (no 200K blackbody)",
+    "spurious_gamma_bb": 0.1738,
+    "spurious_t_waste_bb": 131.4,
+    "red_chi2_bb": 0.0,
+    "chi2_mbb_pah": 0.0,
+    "pass_estimator_a_falsely": false
+  },
+  "A2_aperture_and_beam_counterexamples": {
+    "true_normal_gamma_bb": 0.02,
+    "aperture_mismatch_2mag_gamma_bb": 0.1009,
+    "aperture_mismatch_red_chi2": 97.32,
+    "beam_blend_220K_gamma_bb": 0.3231,
+    "beam_blend_pass_a_falsely": true
+  },
+  "A3_redshift_kcorr": {
+    "pure_bb_gamma_at_z0": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "pure_bb_gamma_at_z020": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "t_obs_over_t_rest_expected_0.8333": [
+      0.8333,
+      0.8333,
+      0.8333
+    ]
+  },
+  "A4_multi_temp_shell": {
+    "true_gamma": 0.6,
+    "recovered_gamma_bb": 0.6069,
+    "recovered_t_waste_bb": 296.3,
+    "red_chi2_bb": 9.399,
+    "delta_bic_bb_agn": -19.32,
+    "pass_estimator_a": false
+  },
+  "A5_w3_bandpass_bias_150K": {
+    "flux_ratio_band_over_mono": 1.0122,
+    "mag_bias": -0.0131
+  },
+  "A5_w3_bandpass_bias_300K": {
+    "flux_ratio_band_over_mono": 0.8405,
+    "mag_bias": 0.1886
+  },
+  "A6_mahalanobis_non_gaussianity": {
+    "chi2_6_p95_theoretical": 3.548,
+    "empirical_normal_p95": 5.538,
+    "empirical_normal_frac_gt_chi2_95": 0.1118,
+    "chi2_6_p99_theoretical": 4.1,
+    "empirical_normal_p99": 12.463,
+    "empirical_normal_frac_gt_chi2_99": 0.0867
+  },
+  "A8_stellar_bb_approx_on_real_2mrs": {
+    "n_galaxies": 200,
+    "median_red_chi2_bb": 3.631,
+    "p90_red_chi2_bb": 5.794,
+    "median_gamma_bb": 0.0027,
+    "p95_gamma_bb": 0.1497
+  }
+}

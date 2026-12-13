@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this audit, code, or reproduced results, please cite it as below."
+title: "G-HAT Waste-Heat Audit (2026): Blind Re-Audit of the 50 Highest-Gamma Galaxies"
+version: "0.2.0"
+date-released: "2026-12-13"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/rpinho/ghat-waste-heat-audit-2026"
+authors:
+  - family-names: "Pinho"
+    given-names: "Ricardo"
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+abstract: >-
+  An independent, pre-registered, strictly blind re-audit of the 50 highest-gamma
+  mid-infrared-excess galaxies from the G-HAT survey (Griffith et al. 2015, ApJS 217, 25,
+  Table 6). Combining 7-band 2MASS+AllWISE SED modeling, 6D color-space outlier scoring
+  against public galaxy/AGN/ULIRG catalogs, and multi-catalog cross-matching (Gaia DR3,
+  SIMBAD, NED, Legacy Surveys DR10, IRAS, AKARI, NVSS) yields 2/50 frozen pipeline
+  survivors (Arp 220 and 2MASX J05432362+5400439) and 0/50 credible Type-III Kardashev
+  waste-heat anomalies after far-IR and literature verification. Directed by Ricardo Pinho;
+  analysis and independent blind CLEAN_ROOM refereeing performed by AI agents; numbers
+  reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
+keywords:
+  - "SETI"
+  - "technosignatures"
+  - "Kardashev Type III"
+  - "G-HAT"
+  - "WISE"
+  - "mid-infrared"
+  - "ULIRG"
+  - "LIRG"

@@ -1,0 +1,124 @@
+{
+  "n_targets": 50,
+  "n_with_7band_photometry": 45,
+  "n_extended_matched_photometry": 38,
+  "median_ghat_gamma_2015": 0.54,
+  "median_our_gamma_bb": 0.6964,
+  "median_our_t_waste_bb": 165.7,
+  "pass_estimator_a_count": 16,
+  "pass_estimator_b_count": 28,
+  "pass_estimator_c_count": 7,
+  "pass_ab_photometry_only_count": 9,
+  "pass_all_abc_count": 2,
+  "veto_breakdown": {
+    "veto_known_agn": 35,
+    "veto_known_starburst_ulirg": 6,
+    "veto_beam_blend_or_artifact": 24,
+    "veto_galactic_star_or_ism": 9,
+    "flag_high_z_kcorr": 3,
+    "low_gal_lat_lt_10deg": 0
+  },
+  "survivors_all_abc": [
+    {
+      "ghat_rank": 3,
+      "ghat_note": "Arp 220",
+      "simbad_main_id": "[CMS2002] X-4",
+      "simbad_otype_2026": "X",
+      "gamma_bb": 0.7953664178143729,
+      "t_waste_bb": 139.67703770051733,
+      "d_astro_min": 4.0419787041367155
+    },
+    {
+      "ghat_rank": 41,
+      "ghat_note": "2MASX J05432362+5400439",
+      "simbad_main_id": "2MASX J05432362+5400439",
+      "simbad_otype_2026": "G",
+      "gamma_bb": 0.5557146076536853,
+      "t_waste_bb": 173.59441965012434,
+      "d_astro_min": 3.5957497648322554
+    }
+  ],
+  "survivors_photometry_ab_only": [
+    {
+      "ghat_rank": 2,
+      "ghat_note": "IRAS 04259-0440",
+      "simbad_main_id": "IRAS 04259-0440",
+      "simbad_otype_2026": "LIN",
+      "gamma_bb": 0.7604921724971062,
+      "t_waste_bb": 151.00386901950108,
+      "veto_reasons": "VETO_BEAM_BLEND_OR_ARTIFACT;VETO_KNOWN_AGN"
+    },
+    {
+      "ghat_rank": 3,
+      "ghat_note": "Arp 220",
+      "simbad_main_id": "[CMS2002] X-4",
+      "simbad_otype_2026": "X",
+      "gamma_bb": 0.7953664178143729,
+      "t_waste_bb": 139.67703770051733,
+      "veto_reasons": ""
+    },
+    {
+      "ghat_rank": 9,
+      "ghat_note": "MCG +02-60-017",
+      "simbad_main_id": "Z 432-31",
+      "simbad_otype_2026": "Sy2",
+      "gamma_bb": 0.6963967889664239,
+      "t_waste_bb": 155.04727834531232,
+      "veto_reasons": "VETO_KNOWN_AGN"
+    },
+    {
+      "ghat_rank": 12,
+      "ghat_note": "IC 860",
+      "simbad_main_id": "IC  860",
+      "simbad_otype_2026": "LIN",
+      "gamma_bb": 0.37350135595195566,
+      "t_waste_bb": 129.93553350157256,
+      "veto_reasons": "VETO_KNOWN_AGN"
+    },
+    {
+      "ghat_rank": 14,
+      "ghat_note": "IC 4686",
+      "simbad_main_id": "IC 4686",
+      "simbad_otype_2026": "AG?",
+      "gamma_bb": 0.6728615861186802,
+      "t_waste_bb": 151.14310883326317,
+      "veto_reasons": "VETO_GALACTIC_STAR_OR_ISM;VETO_BEAM_BLEND_OR_ARTIFACT;VETO_KNOWN_AGN;VETO_KNOWN_STARBURST_ULIRG"
+    },
+    {
+      "ghat_rank": 29,
+      "ghat_note": "2MASX J00082041+4037560",
+      "simbad_main_id": "NPM1G +40.0002",
+      "simbad_otype_2026": "Sy2",
+      "gamma_bb": 0.8849043366470765,
+      "t_waste_bb": 129.34624412439433,
+      "veto_reasons": "VETO_BEAM_BLEND_OR_ARTIFACT;VETO_KNOWN_AGN"
+    },
+    {
+      "ghat_rank": 30,
+      "ghat_note": "NGC 814",
+      "simbad_main_id": "NGC   814",
+      "simbad_otype_2026": "AG?",
+      "gamma_bb": 0.5156846917487051,
+      "t_waste_bb": 164.09570686398285,
+      "veto_reasons": "VETO_BEAM_BLEND_OR_ARTIFACT;VETO_KNOWN_AGN"
+    },
+    {
+      "ghat_rank": 41,
+      "ghat_note": "2MASX J05432362+5400439",
+      "simbad_main_id": "2MASX J05432362+5400439",
+      "simbad_otype_2026": "G",
+      "gamma_bb": 0.5557146076536853,
+      "t_waste_bb": 173.59441965012434,
+      "veto_reasons": ""
+    },
+    {
+      "ghat_rank": 43,
+      "ghat_note": "2XMM J105918.1+243234",
+      "simbad_main_id": "IRAS 10565+2448",
+      "simbad_otype_2026": "LIN",
+      "gamma_bb": 0.5928216272552327,
+      "t_waste_bb": 172.41054871746246,
+      "veto_reasons": "VETO_KNOWN_AGN"
+    }
+  ]
+}
