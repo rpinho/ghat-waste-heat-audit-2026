@@ -1,6 +1,7 @@
 # LAUNCH_FACTS.md — Verified Numbers & Claim Boundaries
 
 **Repository:** `https://github.com/rpinho/ghat-waste-heat-audit-2026`  
+**Zenodo DOI (Version 0.2.0):** `https://doi.org/10.5281/zenodo.25158971` (Concept DOI: `https://doi.org/10.5281/zenodo.25158970`)  
 **Author / Director:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)  
 **Verification Status:** Blind `CLEAN_ROOM` Referee R2 **`VERDICT: ACCEPT`** (0 FATAL, 0 open MINOR). **Not externally peer-reviewed.**  
 **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind `CLEAN_ROOM` refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.

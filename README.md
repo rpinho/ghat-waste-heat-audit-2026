@@ -1,5 +1,6 @@
 # G-HAT Waste-Heat Audit (2026): Blind Re-Audit of the 50 Highest-$\gamma$ Galaxies
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158971.svg)](https://doi.org/10.5281/zenodo.25158971)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
 
@@ -87,6 +88,12 @@ Expected SHA-256 prefixes (verified in [`REFEREE_R2.md`](REFEREE_R2.md)):
 
 - **Target sample:** Griffith, R. L., Wright, J. T., Maldonado, J., Povich, M. S., Sigurdsson, S., & Mullan, B. (2015), *The $\hat{G}$ Infrared Search for Extraterrestrial Civilizations with Large Energy Supplies. III. The Reddest Extended Sources in WISE*, ApJS 217, 25 (`arXiv:1504.03418`, Table 6).
 - **Public catalogs:** 2MASS PSC/XSC, IRSA AllWISE, 2MRS (Huchra et al. 2012), Véron-Cetty & Véron (2010, VV10), IRAS RBGS (Sanders et al. 2003), IRAS Faint Source Catalog (`II/156A`), AKARI-FIS (`II/298`), AKARI-IRC (`II/297`), NVSS (`VIII/65`), Gaia DR3, SIMBAD, NED, and Legacy Surveys DR10.
+
+## Citation
+
+If you use this audit, code, or reproduced results, please cite the archived Zenodo release:
+
+> Pinho, R. (2026). *G-HAT Waste-Heat Audit (2026): Blind Re-Audit of the 50 Highest-Gamma Galaxies* (Version 0.2.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25158971 (Concept DOI: https://doi.org/10.5281/zenodo.25158970)
 
 ## License
 

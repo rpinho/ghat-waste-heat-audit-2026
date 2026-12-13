@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this audit, code, or reproduced results, please cite it as below."
 title: "G-HAT Waste-Heat Audit (2026): Blind Re-Audit of the 50 Highest-Gamma Galaxies"
 version: "0.2.0"
+doi: "10.5281/zenodo.25158971"
 date-released: "2026-12-13"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/rpinho/ghat-waste-heat-audit-2026"
